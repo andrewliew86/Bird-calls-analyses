@@ -1,0 +1,38 @@
+id,file,start,end,low,high,description,origin
+W01,8270,4.97,5.66,2400,7600,rising whistle,01
+W02,8270,10.70,11.40,2400,7600,rising whistle,extra
+B01,8271,0.10,0.365,3800,11000,rough burst,03
+B02,8271,0.37,0.74,3800,11000,rough burst,03
+F01,8271,1.77,2.07,5900,9800,falling note,02
+F02,8271,2.20,2.49,5900,9000,falling note,02
+F03,8271,2.62,2.94,5400,8700,falling note,02
+F04,8271,4.16,4.46,5600,8800,falling note,extra
+F05,8271,4.55,4.87,5900,8800,falling note,extra
+F06,8271,8.34,8.64,5800,9100,falling note,extra
+F07,8271,8.75,9.05,5600,8700,falling note,extra
+F08,8271,9.24,9.57,5600,8700,falling note,extra
+T01,8274(1),0.51,0.66,2450,4400,low tick amid pulses,04
+T02,8274(1),0.76,1.08,5900,9300,curling chirp,05
+T03,8274(1),1.76,2.06,4650,5800,short level note,extra
+T04,8274(1),6.26,6.44,2850,4000,lower chip,06
+T05,8274(1),6.52,6.82,5700,7150,higher chip,06
+T06,8274(1),8.23,8.39,2450,4500,sharp upsweep,extra
+S01,8286,5.94,6.27,4200,4900,level whistle,07
+S02,8286,6.70,7.13,4350,6000,fuzzy chirp,07
+S03,8286,7.13,7.47,3050,3750,soft level whistle,07
+R01,8292,10.37,11.14,3900,6300,chattering phrase,09
+H01,8293,1.36,1.65,5750,6550,upper tone,10
+H02,8293,2.01,2.32,6150,6750,upper tone,10
+H03,8293,2.35,2.69,5300,6000,upper tone,10
+H04,8293,2.70,3.20,5900,6550,upper tone,10
+W03,8293,13.27,13.91,2400,7450,late upsweep,extra
+C01,8299,0.30,0.65,700,11000,stacked bands,cockatoo
+C02,8299,1.51,1.90,700,11000,stacked bands,cockatoo
+C03,8299,2.31,2.68,700,11000,stacked bands,cockatoo
+C04,8299,4.32,4.81,700,11000,stacked bands,cockatoo
+C05,8299,4.85,5.28,700,11000,stacked bands,cockatoo
+C06,8299,5.69,6.18,700,11000,stacked bands,cockatoo
+C07,8299,7.23,7.59,700,11000,stacked bands,cockatoo
+C08,8299,7.84,8.24,700,11000,stacked bands,cockatoo
+C09,8299,8.47,8.82,700,11000,stacked bands,cockatoo
+C10,8299,9.08,9.46,700,11000,stacked bands,cockatoo

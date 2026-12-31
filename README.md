@@ -1,21 +1,27 @@
 # Bird calls at Wilsons Promontory
 
-Which two sound most alike? Listen to [W01](clips/W01.wav), [F02](clips/F02.wav) and [W02](clips/W02.wav) from the Lilly Pilly Gully walk.
+Which two calls sound most alike? Listen to [W01](clips/W01.wav), [F02](clips/F02.wav) and [W02](clips/W02.wav) from the Lilly Pilly Gully walk.
 
-**[Open the short analysis](01-Listen.ipynb)** to see the spectrograms and find each call’s closest match. Four cells compare [37 hand-picked WAVs](clips/) by duration, frequency, bandwidth and pitch movement. They include ten excerpts from a cockatoo recording. Similarity describes the sounds and cannot establish species identity.
+![Spectrograms of W01, F02 and W02 showing two whistles that rise sharply and one high falling chirp](analysis/spectrograms.png)
+
+The two outer whistles rise from about 3 kHz. The middle chirp falls from around 8 kHz. Each plot spans the length of its own clip.
+
+## Three short notebooks
+
+1. [Bird call analysis and clustering](01-Bird-call-analysis-clustering.ipynb) compares [37 hand-picked WAVs](clips/) by duration, centre frequency, bandwidth and frequency change. Explore PCA, HDBSCAN and a [colour-coded Ward tree](analysis/clusters.png).
+2. [BirdNET call identification](02-BirdNET-id%20call.ipynb) scores each clip and three seconds of surrounding audio. BirdNET suggested Golden Whistler for W01 and W02 in both versions. [Compare the scores](analysis/BirdNET.csv). These are candidates for review. Nearby birds can influence the longer windows.
+3. [Bird-call music](03-Bird-Call-Music.ipynb) asks a creative question. Can whistles and chirps become instruments? Render *Gully Groove* and *Golden Canopy* as MP3s in `music/renders/`.
 
 ## Run locally
 
-With Python 3.12, run these commands from the repository root. Open the notebook and select **Run All** for audio playback.
+Use Python 3.12 in a fresh environment. From the repository root run
 
 ```sh
 python -m pip install -r requirements.txt jupyterlab
+python -m pip install -r requirements-birdnet.txt  # only for notebook 02
 python -m jupyterlab
 ```
 
-**[Make music from the calls](03-Bird-Call-Music.ipynb)** renders *Gully Groove* and *Golden Canopy* to `music/renders/` with FFmpeg and libmp3lame.
+Open any notebook and choose **Run All**. Notebook 02 runs [BirdNET V2.4](https://github.com/birdnet-team/BirdNET-Analyzer) locally using the model bundled with [birdnetlib](https://github.com/joeweiss/birdnetlib). Notebook 03 requires FFmpeg with libmp3lame on PATH.
 
-## Reference
-
-- [Source recordings](audio/), [selection times](selections.csv), [review notes](review.csv) and [earlier listening clips](listening/)
-- [Full curated workflow](reference/02-Curated.ipynb) and [automatic detection](reference/01-Automatic.ipynb) use the longer recordings and different features, so their groups can differ from the short analysis.
+[Source recordings](audio/) · [Clip times](selections.csv) · [Review notes](review.csv) · [Earlier listening clips](listening/) · [Extended analyses](reference/)

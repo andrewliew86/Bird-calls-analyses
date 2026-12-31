@@ -1,0 +1,38 @@
+id,clip_label,clip_score,context_label,context_score
+W01,Golden Whistler,0.97,Golden Whistler,0.915
+W02,Golden Whistler,0.985,Golden Whistler,0.96
+B01,Scarlet-breasted Flowerpecker,0.277,Uncertain,0.023
+B02,Black-naped Monarch,0.324,Uncertain,0.023
+F01,Red Warbler,0.549,Uncertain,0.046
+F02,Redwing,0.542,Uncertain,0.041
+F03,Purple-rumped Sunbird,0.251,Uncertain,0.093
+F04,Uncertain,0.116,Uncertain,0.088
+F05,Eurasian Blackbird,0.319,Uncertain,0.054
+F06,Uncertain,0.203,Uncertain,0.109
+F07,Golden-browed Warbler,0.254,Uncertain,0.109
+F08,Uncertain,0.236,Uncertain,0.109
+T01,Uncertain,0.161,Uncertain,0.048
+T02,Golden-browed Warbler,0.407,Uncertain,0.048
+T03,Uncertain,0.233,Uncertain,0.04
+T04,Uncertain,0.185,Uncertain,0.062
+T05,Uncertain,0.216,Uncertain,0.052
+T06,Uncertain,0.033,Uncertain,0.063
+S01,Uncertain,0.097,Uncertain,0.017
+S02,Uncertain,0.068,Uncertain,0.03
+S03,Uncertain,0.142,Uncertain,0.024
+R01,Uncertain,0.111,Uncertain,0.051
+H01,Pygmy Cupwing,0.741,Uncertain,0.228
+H02,Pygmy Cupwing,0.748,Golden Whistler,0.28
+H03,Pygmy Cupwing,0.28,Uncertain,0.211
+H04,Pygmy Cupwing,0.294,Golden Whistler,0.47
+W03,Golden Whistler,0.951,Uncertain,0.135
+C01,Little Corella,0.968,Little Corella,0.969
+C02,White-eyed Parakeet,0.446,Little Corella,0.983
+C03,Little Corella,0.929,Little Corella,0.97
+C04,Little Corella,0.981,Little Corella,0.995
+C05,Uncertain,0.201,Little Corella,0.988
+C06,Uncertain,0.178,Little Corella,0.976
+C07,Little Corella,0.992,Little Corella,0.995
+C08,Little Corella,0.962,Little Corella,0.999
+C09,Little Corella,0.687,Little Corella,0.998
+C10,Little Corella,0.968,Little Corella,0.999

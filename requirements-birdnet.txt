@@ -1,0 +1,3 @@
+-r requirements.txt
+birdnetlib==0.18.1
+ai-edge-litert==2.5.0

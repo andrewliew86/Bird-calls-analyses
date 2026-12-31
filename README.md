@@ -9,7 +9,7 @@ The two outer whistles rise from about 3 kHz. The middle chirp falls from around
 ## Three short notebooks
 
 1. [Bird call analysis and clustering](01-Bird-call-analysis-clustering.ipynb) compares [37 hand-picked WAVs](clips/) by duration, centre frequency, bandwidth and frequency change. Explore PCA, HDBSCAN and a [colour-coded Ward tree](analysis/clusters.png).
-2. [BirdNET call identification](02-BirdNET-id%20call.ipynb) scores each clip and three seconds of surrounding audio. BirdNET suggested Golden Whistler for W01 and W02 in both versions. [Compare the scores](analysis/BirdNET.csv). These are candidates for review. Nearby birds can influence the longer windows.
+2. [BirdNET call identification](02-BirdNET-id%20call.ipynb) uses a **deep learning model** to identify bird species by sound. BirdNET’s [convolutional neural network](https://birdnet.cornell.edu/about/) scores each isolated clip and three seconds of surrounding audio separately. BirdNET suggested Golden Whistler for W01 and W02 in both versions. [Compare the scores](analysis/BirdNET.csv). These are candidates for review. Nearby birds can influence the longer windows.
 3. [Bird-call music](03-Bird-Call-Music.ipynb) asks a creative question. Can whistles and chirps become instruments? Render *Gully Groove* and *Golden Canopy* as MP3s in `music/renders/`.
 
 ## Run locally

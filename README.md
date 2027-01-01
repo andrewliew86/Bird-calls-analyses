@@ -16,7 +16,7 @@ The first three notebooks use 37 clips from Wilsons Promontory.
 2. [Identify birds with BirdNET](02-BirdNET-id%20call.ipynb). This [deep learning model](https://birdnet.cornell.edu/about/) suggested Golden Whistler for both rising whistles, with and without surrounding audio. [Compare the scores](analysis/BirdNET.csv). Nearby birds can influence the predictions.
 3. [Turn calls into music](03-Bird-Call-Music.ipynb). Hear how a slowed whistle becomes a bass line and render *Gully Groove* and *Golden Canopy*.
 
-The [Melbourne South East notebook](Melbourne_South_East.ipynb) repeats the analysis on 22 more clips. [B01](Melbourne_South_East/clips/Melbourne_South_East-B01.wav) and [B04](Melbourne_South_East/clips/Melbourne_South_East-B04.wav) are the closest pair in that set.
+The [Melbourne South East notebook](04-Melbourne_South_East.ipynb) repeats the analysis on 22 more clips. [B01](Melbourne_South_East/clips/Melbourne_South_East-B01.wav) and [B04](Melbourne_South_East/clips/Melbourne_South_East-B04.wav) are the closest pair in that set.
 
 ## Recordings and results
 

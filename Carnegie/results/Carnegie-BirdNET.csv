@@ -1,0 +1,23 @@
+id,clip_label,clip_score,context_label,context_score
+A01,Uncertain,0.133,Uncertain,0.238
+A02,Brown Thrasher,0.252,Uncertain,0.238
+A03,Uncertain,0.17,Common Myna,0.845
+A04,Common Myna,0.9,Common Myna,0.944
+A05,Uncertain,0.235,Common Myna,0.459
+A06,Common Myna,0.509,Common Myna,0.404
+A07,Uncertain,0.155,Uncertain,0.18
+A08,Virginia Rail,0.263,Brown-breasted Kingfisher,0.346
+A09,Uncertain,0.207,Common Myna,0.384
+A10,Uncertain,0.072,Common Myna,0.339
+A11,Uncertain,0.249,Common Myna,0.505
+A12,White-throated Kingfisher,0.987,Common Myna,0.505
+B01,Uncertain,0.098,Common Myna,0.444
+B02,Uncertain,0.039,Common Myna,0.444
+B03,Uncertain,0.228,Uncertain,0.206
+B04,Uncertain,0.112,Uncertain,0.099
+B05,Verdin,0.975,Uncertain,0.075
+B06,Rose-ringed Parakeet,0.345,Uncertain,0.113
+B07,Uncertain,0.233,Common Myna,0.603
+B08,Common Myna,0.936,Common Myna,0.808
+B09,Uncertain,0.037,Common Myna,0.634
+B10,Uncertain,0.223,Uncertain,0.038

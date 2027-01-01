@@ -1,0 +1,23 @@
+id,file,start,end,low,high,description
+A01,8340,0.36,0.78,2100,6400,Stacked whistle
+A02,8340,0.84,1.68,1750,8100,Chattering phrase
+A03,8340,2.06,2.86,1650,7800,Soft pulses
+A04,8340,2.91,3.58,1650,8400,Rough double call
+A05,8340,4.84,5.39,2550,8700,Thin paired chips
+A06,8340,5.91,6.40,1900,8300,Short falling call
+A07,8340,7.54,8.36,4100,7850,High sliding trill
+A08,8340,8.64,9.47,2850,7750,Two-tier whistle
+A09,8340,11.72,12.08,2200,8650,Falling pair
+A10,8340,12.32,13.16,4000,7650,High curved notes
+A11,8340,13.19,13.63,2100,7900,Two-step descent
+A12,8340,14.10,14.78,2200,9100,Fluttering whistle
+B01,8341,0.57,1.21,3500,8100,High staccato notes
+B02,8341,1.21,1.55,2300,7700,Downward flick
+B03,8341,2.60,3.46,1600,8300,Rising chatter
+B04,8341,4.21,4.83,3950,8200,High staccato notes
+B05,8341,4.84,5.36,3000,6400,Two soft hooks
+B06,8341,5.52,5.83,1500,8750,Layered swoop
+B07,8341,6.04,7.19,1200,7950,Warbling phrase
+B08,8341,7.27,7.97,1550,8100,Stepped whistle
+B09,8341,8.76,9.70,3100,9250,Long paired whistles
+B10,8341,9.70,10.05,1900,8800,Short final chip

@@ -12,7 +12,7 @@ def isolate():
     (HERE/'clips').mkdir(exist_ok=True)
     picks = pd.read_csv(HERE/'Carnegie-selections.csv')
     for file, rows in picks.groupby('file'):
-        fs, data = wavfile.read(HERE/f'audio/Carnegie_IMG_{file}.wav')
+        fs, data = wavfile.read(HERE.parent/f'audio/Carnegie/Carnegie_IMG_{file}.wav')
         assert fs == 24000 and data.ndim == 1 and data.dtype == np.int16
         x = data.astype(float)/32768
         frame = dict(fs=fs, nperseg=600, noverlap=528)

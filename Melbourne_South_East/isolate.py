@@ -1,4 +1,4 @@
-"""Rebuild hand-picked Carnegie phrases from the two 24 kHz field recordings."""
+"""Rebuild hand-picked Melbourne South East phrases from the two 24 kHz field recordings."""
 from pathlib import Path
 import numpy as np
 import pandas as pd
@@ -10,9 +10,9 @@ HERE = Path(__file__).resolve().parent
 
 def isolate():
     (HERE/'clips').mkdir(exist_ok=True)
-    picks = pd.read_csv(HERE/'Carnegie-selections.csv')
+    picks = pd.read_csv(HERE/'Melbourne_South_East-selections.csv')
     for file, rows in picks.groupby('file'):
-        fs, data = wavfile.read(HERE.parent/f'audio/Carnegie/Carnegie_IMG_{file}.wav')
+        fs, data = wavfile.read(HERE.parent/f'audio/Melbourne_South_East/Melbourne_South_East_IMG_{file}.wav')
         assert fs == 24000 and data.ndim == 1 and data.dtype == np.int16
         x = data.astype(float)/32768
         frame = dict(fs=fs, nperseg=600, noverlap=528)
@@ -31,7 +31,7 @@ def isolate():
             clip[:n] *= fade
             clip[-n:] *= fade[::-1]
             clip = np.rint(27000*clip/abs(clip).max()).astype('int16')
-            wavfile.write(HERE/f'clips/Carnegie-{row.id}.wav', fs, clip)
+            wavfile.write(HERE/f'clips/Melbourne_South_East-{row.id}.wav', fs, clip)
 
 if __name__ == '__main__':
     isolate()

@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 def gallery(picks,spectra):
     fig, axes = plt.subplots(6,4,figsize=(13,12.2), facecolor='#f8f7f2')
     fig.subplots_adjust(left=.055,right=.98,bottom=.055,top=.88,hspace=.72,wspace=.17)
-    fig.text(.053,.951,'Carnegie   /   A field guide by ear',size=25,weight='bold',color='#132d3d')
+    fig.text(.053,.951,'Melbourne South East   /   A field guide by ear',size=25,weight='bold',color='#132d3d')
     fig.text(.055,.915,'A   •   IMG_8340       B   •   IMG_8341           |           Seconds from clip start   /   frequency in kHz   /   brightness relative to each peak',size=11,color='#475b64')
     for ax,row in zip(axes.flat,picks.itertuples()):
         p,t,f=spectra[row.id]

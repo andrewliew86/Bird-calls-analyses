@@ -16,14 +16,14 @@ The first three notebooks use 37 clips from Wilsons Promontory.
 2. [Identify birds with BirdNET](02-BirdNET-id%20call.ipynb). This [deep learning model](https://birdnet.cornell.edu/about/) suggested Golden Whistler for both rising whistles, with and without surrounding audio. [Compare the scores](analysis/BirdNET.csv). Nearby birds can influence the predictions.
 3. [Turn calls into music](03-Bird-Call-Music.ipynb). Hear how a slowed whistle becomes a bass line and render *Gully Groove* and *Golden Canopy*.
 
-The [Carnegie notebook](Carnegie.ipynb) repeats the analysis on 22 more clips. [B01](Carnegie/clips/Carnegie-B01.wav) and [B04](Carnegie/clips/Carnegie-B04.wav) are the closest pair in that set.
+The [Melbourne South East notebook](Melbourne_South_East.ipynb) repeats the analysis on 22 more clips. [B01](Melbourne_South_East/clips/Melbourne_South_East-B01.wav) and [B04](Melbourne_South_East/clips/Melbourne_South_East-B04.wav) are the closest pair in that set.
 
 ## Recordings and results
 
 | Collection | Recordings | Analysis |
 | --- | --- | --- |
 | Wilsons Promontory | [Source audio](audio/) · [Clips](clips/) · [Times](selections.csv) | [Plots and scores](analysis/) · [Review notes](review.csv) · [Extended analyses](reference/) |
-| Carnegie | [Source audio](audio/Carnegie/) · [Clips](Carnegie/clips/) · [Times](Carnegie/Carnegie-selections.csv) | [Plots and scores](Carnegie/results/) · [Music script](Carnegie/Carnegie_music.py) |
+| Melbourne South East | [Source audio](audio/Melbourne_South_East/) · [Clips](Melbourne_South_East/clips/) · [Times](Melbourne_South_East/Melbourne_South_East-selections.csv) | [Plots and scores](Melbourne_South_East/results/) · [Music script](Melbourne_South_East/music.py) |
 
 ## Run locally
 
@@ -36,4 +36,4 @@ python -m jupyterlab
 
 Open a notebook and choose **Run All**. [BirdNET V2.4](https://github.com/birdnet-team/BirdNET-Analyzer) runs locally using the model bundled with [birdnetlib](https://github.com/joeweiss/birdnetlib). For notebooks 01 and 03 alone, `requirements.txt` is sufficient.
 
-Music rendering requires FFmpeg with libmp3lame on PATH. Notebook 03 renders the first two tracks. Run `python Carnegie/Carnegie_music.py` for *Carnegie Afterglow*.
+Music rendering requires FFmpeg with libmp3lame on PATH. Notebook 03 renders the first two tracks. Run `python Melbourne_South_East/music.py` for *Melbourne South East Afterglow*.

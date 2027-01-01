@@ -1,4 +1,4 @@
-"""Carnegie Afterglow · an original 28-bar piece scored entirely for field recordings."""
+"""Melbourne South East Afterglow · an original 28-bar piece scored entirely for field recordings."""
 from pathlib import Path
 import subprocess
 import numpy as np
@@ -8,7 +8,7 @@ from scipy import signal
 HERE = Path(__file__).resolve().parent
 SR, BEAT = 48000, 60 / 100
 rng = np.random.default_rng(8341)
-bank = {p.stem.split('-')[1]: wavfile.read(p)[1]/32768. for p in (HERE/'clips').glob('Carnegie-*.wav')}
+bank = {p.stem.split('-')[1]: wavfile.read(p)[1]/32768. for p in (HERE/'clips').glob('Melbourne_South_East-*.wav')}
 mix = np.zeros((round((112*BEAT+2)*SR),2))
 room = mix.copy()
 
@@ -176,5 +176,5 @@ dest=HERE/'renders'
 dest.mkdir(exist_ok=True)
 subprocess.run(['ffmpeg','-loglevel','error','-y','-f','f32le','-ar',str(SR),'-ac','2',
                 '-i','pipe:0','-codec:a','libmp3lame','-b:a','256k',
-                '-metadata','title=Carnegie Afterglow','-metadata','album=Bird calls of Victoria',
-                str(dest/'Carnegie-Afterglow.mp3')],input=master.astype('<f4').tobytes(),check=True)
+                '-metadata','title=Melbourne South East Afterglow','-metadata','album=Bird calls of Victoria',
+                str(dest/'Melbourne_South_East-Afterglow.mp3')],input=master.astype('<f4').tobytes(),check=True)
